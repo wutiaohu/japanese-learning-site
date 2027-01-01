@@ -1,0 +1,9 @@
+CREATE TABLE export_history (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  book_name TEXT NOT NULL,
+  template TEXT NOT NULL,
+  shuffled INTEGER NOT NULL DEFAULT 0,
+  word_ids TEXT NOT NULL,
+  page_count INTEGER NOT NULL DEFAULT 1,
+  created_at INTEGER NOT NULL
+);

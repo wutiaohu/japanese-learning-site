@@ -1,0 +1,214 @@
+{
+ "exported_from": "empty snapshot: schema + migration records only, no personal data",
+ "version": "v47",
+ "tables": {
+  "__drizzle_migrations": {
+   "columns": [
+    "id",
+    "hash",
+    "created_at"
+   ],
+   "rows": [
+    {
+     "id": null,
+     "hash": "9d0ce3a4104592ad945fa542a9a987544fd27f214e2214f15af1b9d1c38ea8f4",
+     "created_at": 1798534114068
+    },
+    {
+     "id": null,
+     "hash": "01c5bdc7ab5a22e899c10387518289a07469d277aeca7c9aaab4acc1092dbd7a",
+     "created_at": 1798534114068
+    },
+    {
+     "id": null,
+     "hash": "4b9b24a83a1613b676be3d764e91b3707104f4a7801cdf483d392e4733d19dff",
+     "created_at": 1798534833485
+    },
+    {
+     "id": null,
+     "hash": "7258f219f93ce96219c30b15df870f6ee48468772a9020e91d0179ff8ec795ec",
+     "created_at": 1798536092141
+    },
+    {
+     "id": null,
+     "hash": "7c334d6d7e2dd89c581be892183b860152072845b059458ea4f47110dc394557",
+     "created_at": 1798537992643
+    },
+    {
+     "id": null,
+     "hash": "e251859f857dae2d011fbaa0f67a3cc99bf23ce9cbfc4dbf367039aa7c27dc71",
+     "created_at": 1798540685932
+    },
+    {
+     "id": null,
+     "hash": "0b290ab26442e853d6934b35ccd3239cdc86e847cf7d8137322be7b91c7c0feb",
+     "created_at": 1798545555294
+    },
+    {
+     "id": null,
+     "hash": "9ef93bf5b6349c9c9b4111b58c7ec4f2b5dfce1c45f4f2fc7f8cf592fd25f4b1",
+     "created_at": 1798554788982
+    },
+    {
+     "id": null,
+     "hash": "cc20e4905419a2b2d36e0d037c42dc656038e4ba96e38cb0f322bb503ab3b5b3",
+     "created_at": 1798555446106
+    },
+    {
+     "id": null,
+     "hash": "46cf9ba07a61477416314f692576ee041b4f9e3abf8a9c91e6aa59c9f8599eb5",
+     "created_at": 1798555755417
+    },
+    {
+     "id": null,
+     "hash": "d7453fe7bda700788debdb647827b9170ac30de95366f728c8f6821423ca84b3",
+     "created_at": 1798596585866
+    }
+   ]
+  },
+  "activity": {
+   "columns": [
+    "day",
+    "count"
+   ],
+   "rows": []
+  },
+  "card_state": {
+   "columns": [
+    "word_id",
+    "level",
+    "due_date",
+    "correct",
+    "wrong",
+    "favorite",
+    "updated_at",
+    "in_newbook",
+    "learned_day",
+    "last_grade",
+    "mastered",
+    "spell_wrong",
+    "newbook_day",
+    "favorite_day",
+    "wrong_day",
+    "wrong_cleared",
+    "answer_wrong"
+   ],
+   "rows": []
+  },
+  "corrections": {
+   "columns": [
+    "word_id",
+    "text",
+    "updated_at"
+   ],
+   "rows": []
+  },
+  "custom_books": {
+   "columns": [
+    "id",
+    "name",
+    "created_at",
+    "updated_at"
+   ],
+   "rows": []
+  },
+  "custom_words": {
+   "columns": [
+    "id",
+    "book_id",
+    "sort",
+    "word",
+    "reading",
+    "zh",
+    "pos",
+    "ex_jp",
+    "ex_zh",
+    "unit",
+    "reuse_id",
+    "origin"
+   ],
+   "rows": []
+  },
+  "export_history": {
+   "columns": [
+    "id",
+    "book_name",
+    "template",
+    "shuffled",
+    "word_ids",
+    "page_count",
+    "created_at"
+   ],
+   "rows": []
+  },
+  "lesson_state": {
+   "columns": [
+    "lesson_id",
+    "completed_at"
+   ],
+   "rows": []
+  },
+  "notes": {
+   "columns": [
+    "word_id",
+    "text",
+    "updated_at"
+   ],
+   "rows": []
+  },
+  "quiz_attempts": {
+   "columns": [
+    "id",
+    "mode",
+    "score",
+    "total",
+    "day",
+    "created_at"
+   ],
+   "rows": []
+  },
+  "sentence_favs": {
+   "columns": [
+    "id",
+    "word_id",
+    "jp",
+    "zh",
+    "created_at"
+   ],
+   "rows": []
+  },
+  "settings": {
+   "columns": [
+    "key",
+    "value"
+   ],
+   "rows": []
+  },
+  "wordbook_words": {
+   "columns": [
+    "book_id",
+    "word_id",
+    "added_day"
+   ],
+   "rows": []
+  },
+  "wordbooks": {
+   "columns": [
+    "id",
+    "name",
+    "created_at"
+   ],
+   "rows": []
+  },
+  "wrong_events": {
+   "columns": [
+    "id",
+    "word_id",
+    "day",
+    "kind",
+    "created_at"
+   ],
+   "rows": []
+  }
+ }
+}

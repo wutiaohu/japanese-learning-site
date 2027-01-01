@@ -1,0 +1,8 @@
+{
+  "description": "A calm, vocabulary-first Japanese learning site in the style of a word-memorisation app: Minna no Nihongo I word book completed lesson by lesson (989 words, lessons 1-25) with matching 25-lesson grammar course, JLPT N5-N1 graded word books, context-guess learning, forgetting-curve review, pull-down word search, listening, dictation and spelling.",
+  "entry": "client/dist/index.html",
+  "name": "日语学习",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "ri-yu-xue-xi-wang-zhan"
+}

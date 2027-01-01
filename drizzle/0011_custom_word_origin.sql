@@ -1,0 +1,1 @@
+ALTER TABLE custom_words ADD COLUMN origin TEXT NOT NULL DEFAULT '';
